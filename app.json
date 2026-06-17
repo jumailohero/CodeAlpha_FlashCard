@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "Smart Flashcard API Quiz",
+    "slug": "smart-flashcard-quiz",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#4f46e5"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.quiz.smartgemini"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#312e81"
+      },
+      "package": "com.quiz.smartgemini"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}

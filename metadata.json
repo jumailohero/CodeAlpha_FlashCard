@@ -1,0 +1,6 @@
+{
+  "name": "Flashcard Quiz",
+  "description": "A simple, clean flashcard quiz app for studying with card customization and interactive study mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
